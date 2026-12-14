@@ -2,7 +2,7 @@
 
 Panduan tertulis pendamping tutorial YouTube channel **Bu Ah**: membuat invoice dan nota digital dari HP, gratis, lalu mengirimnya lewat WhatsApp dengan sopan dan tercatat.
 
-Video: (menyusul)
+Video: https://youtu.be/yr53I-fWj20 (terbit 15 Des 2026 09:00 WIB)
 
 Konsep kunci: **satu invoice yang jelas — dari siapa, untuk siapa, beli apa, total berapa, bayar ke mana, kapan paling lambat, dan statusnya apa.**
 
